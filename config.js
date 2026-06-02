@@ -27,8 +27,8 @@
 
 const CONFIG = {
   // ── Recipient Info ────────────────────────────────────────────
-  name: "Irene",
-  photo: "./img/irene.jpg",       // Place your photo in the img/ folder
+  name: "Medina Sayang",
+  photo: "./img/medina2.jpeg",       // Place your photo in the img/ folder
   music: "./music/hbd.mpeg",      // Place your music in the music/ folder
 
   // ── Theme Colors ──────────────────────────────────────────────
@@ -56,38 +56,38 @@ const CONFIG = {
     {
       type: "greeting",
       title: "Hi",
-      subtitle: "I really like your name btw!",
+      subtitle: "Sayangkuhh yang paling akuu Banggakan",
     },
     {
       type: "countdown",
       from: 3,                    // Countdown from this number
-      goText: "🎉",              // Text shown after countdown ends
+      goText: "🎂",              // Text shown after countdown ends
     },
     {
       type: "announcement",
-      text: "It's your birthday!! :D",
+      text: "Happy Birthday Medina Sayang!! :D",
     },
     {
       type: "chatbox",
       message:
-        "Happy birthday to youu!! Wishing you a wonderful year ahead filled with joy, love, and endless happiness!",
+        "Happy birthday to youu Sayang!! Semoga Tahun ini menjadikan kamu perempuan yag kuat yaa, semoga setiap langkahmu dipenuhi senyum, setiap harimu dipenuhi kehangatan, dan setiap momenmu dipenuhi kebahagiaan yang tak ada habisnya, semakin berbakti kepada orang tuayaa, dan semoga tetap menjadi muslimah yang bertakwa yaa sayang!, Kamu pantas mendapatkan semua hal terbaik di dunia.",
       buttonText: "Send",
     },
     {
       type: "ideas",
       lines: [
-        "That's what I was going to do.",
-        "But then I stopped.",
-        "I realised, I wanted to do something <strong>special</strong>.",
+        "Itu yang awalnya ingin aku lakukan.",
+        "Tapi kemudian aku berhenti.",
+        "Aku sadar, aku ingin melakukan sesuatu yang lebih <strong>special</strong>.",
         "Because,",
-        "You are Special <span>:)</span>",
+        "Hari ini, kemarin, dan selamanya, kamu yang paling spesial <span>:)</span>",
       ],
       bigLetters: "SO",
     },
     {
       type: "quote",
-      text: "The more you praise and celebrate your life, the more there is in life to celebrate.",
-      author: "Oprah Winfrey",
+      text: "Selamat ulang tahun, my favorite person. Terima kasih sudah jadi rumah paling nyaman buat aku, Usia boleh bertambah, tapi cintaku ke kamu nggak pernah berkurang. Semoga hubungan kita makin erat dan penuh warna:)",
+      author: "Abang_rzl",
     },
     {
       type: "stars",
@@ -100,7 +100,7 @@ const CONFIG = {
     {
       type: "profile",
       wishTitle: "Happy Birthday!",
-      wishText: "May the js.prototypes always be with you! ;)",
+      wishText: "Sayangkuhhh jadilah pribadi yang lebih baik okkeyyy abang di sampingmuu! ;)",
     },
     {
       type: "fireworks",
@@ -112,8 +112,8 @@ const CONFIG = {
     },
     {
       type: "closing",
-      text: "Okay, now come back and tell me if you liked it.",
-      replayText: "Or click, if you want to watch it again.",
+      text: "Semoga semua doa dan harapanmu terkabul. Kecuali kalau kamu berdoa minta pacar baru, itu tidak bisa diproses. 😤❤️.",
+      replayText: "ILOVE YOUUU MEDINA SAYANG❤️",
     },
   ],
 };

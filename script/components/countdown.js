@@ -13,7 +13,7 @@
       div.innerHTML = `
         <div class="countdown-wrapper">
           ${numbers.map((n) => `<span class="countdown-num">${n}</span>`).join("")}
-          <span class="countdown-go">${section.goText || "🎉"}</span>
+          <span class="countdown-go">${section.goText || "🎂"}</span>
         </div>
       `;
       container.appendChild(div);
